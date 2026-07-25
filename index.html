@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Bokk — Gizlilik Politikası</title>
+<style>
+  :root { color-scheme: dark; }
+  body { margin: 0; background: #0B0F0E; color: #E7F0EC; font: 16px/1.65 -apple-system, "Segoe UI", Roboto, sans-serif; }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 40px 20px 80px; }
+  h1 { font-size: 28px; margin: 0 0 4px; }
+  h2 { font-size: 19px; margin: 34px 0 10px; color: #7CE8C0; }
+  .sub { color: #8FA69E; margin: 0 0 28px; font-size: 14px; }
+  ul { padding-left: 22px; }
+  li { margin: 6px 0; }
+  a { color: #7CE8C0; }
+  .box { background: #131A18; border: 1px solid #223029; border-radius: 14px; padding: 16px 18px; margin: 18px 0; }
+  code { background: #131A18; padding: 2px 6px; border-radius: 6px; font-size: 14px; }
+  footer { margin-top: 40px; color: #6C817A; font-size: 13px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>📻 Bokk — Gizlilik Politikası</h1>
+  <p class="sub">Son güncelleme: 24 Temmuz 2026</p>
+
+  <p>Bokk, arkadaş gruplarının ve oyuncuların kalıcı sesli frekanslarda bas-konuş
+  yapmasını sağlayan bir uygulamadır. Bu politika, uygulamayı kullandığınızda hangi
+  verilerin işlendiğini açıklar. Kısa özet: <strong>hesap açmanız için ad, e-posta veya
+  telefon numarası istemiyoruz ve konuşmalarınızı dinlemiyoruz.</strong></p>
+
+  <h2>1. Toplanan veriler</h2>
+  <ul>
+    <li><strong>Misafir hesabı:</strong> uygulamanın cihazınızda ürettiği rastgele cihaz
+      kimliği, seçtiğiniz takma ad, avatar emojisi ve cihaz dili. E-posta, telefon,
+      gerçek ad veya rehber verisi <em>toplanmaz</em>.</li>
+    <li><strong>Frekans verileri:</strong> oluşturduğunuz/katıldığınız frekansların adı,
+      emojisi, katılım kodu ve üyelikleriniz.</li>
+    <li><strong>Tercihleriniz:</strong> ses maskesi, sessiz saat, bildirim modu, ses
+      kütüphanenizdeki efektler.</li>
+    <li><strong>Bildirim kimliği (FCM token):</strong> uygulama kapalıyken haber
+      verebilmek için. Bildirimleri kapatırsanız silinir.</li>
+    <li><strong>Sesli gönderiler:</strong> karşı taraf ortada yokken bıraktığınız kısa
+      ses kayıtları (aşağıda ayrıntı).</li>
+    <li><strong>Kullanım sayaçları:</strong> hangi ekranın açıldığı, bas-konuş sayısı gibi
+      olaylar. İçerik değil, yalnız sayaçtır.</li>
+    <li><strong>Hata kayıtları:</strong> uygulama çökerse hata mesajı, teknik yığın ve
+      çökmeden önceki adım özetleri.</li>
+    <li><strong>Şikâyet ve engelleme kayıtları:</strong> güvenlik için sakladığımız
+      bildirimler.</li>
+  </ul>
+
+  <h2>2. Konuşmalarınız (en önemli madde)</h2>
+  <div class="box">
+    <p style="margin:0"><strong>Canlı konuşma sunucudan geçmez.</strong> Bas-konuş sesi
+    cihazlar arasında doğrudan (WebRTC / uçtan uca P2P) akar. Sunucu yalnızca "kim hangi
+    frekansta ve kim konuşuyor" bilgisini yönetir. Canlı konuşma
+    <strong>kaydedilmez, saklanmaz, dinlenmez.</strong></p>
+  </div>
+  <p><strong>Tek istisna sesli gönderilerdir:</strong> "kimse yokken mesaj bırak"
+  özelliğini kullanırsanız, o kayıt karşı taraf dinleyebilsin diye sunucumuzda tutulur.
+  Bu kayıtlar <strong>frekansa/kişiye bırakılanlar için 7 gün</strong>, rastgele eşleşme
+  havuzuna bırakılanlar için <strong>48 saat</strong> sonra dosyasıyla birlikte otomatik
+  silinir. Gönderiyi dilediğiniz an kendiniz de silebilirsiniz.</p>
+
+  <h2>3. Cihaz izinleri</h2>
+  <ul>
+    <li><strong>Mikrofon:</strong> yalnız bas-konuş düğmesine bastığınızda ve sesli
+      gönderi kaydederken kullanılır. Arka planda dinleme yapılmaz.</li>
+    <li><strong>Bildirim:</strong> frekansınızda konuşulduğunda haber vermek için.</li>
+    <li><strong>Rehber/konum/kamera izni istenmez.</strong></li>
+  </ul>
+
+  <h2>4. Verilerin paylaşımı</h2>
+  <p>Verilerinizi satmıyoruz ve reklam ağlarıyla paylaşmıyoruz. Yalnız şu hizmet
+  sağlayıcılar devrededir:</p>
+  <ul>
+    <li><strong>Google Firebase Cloud Messaging</strong> — bildirim iletimi.</li>
+    <li><strong>Sunucu barındırma sağlayıcımız</strong> — verilerin saklandığı altyapı.</li>
+  </ul>
+  <p>Ayrıca yasal olarak zorunlu olduğumuz hâllerde yetkili mercilerle paylaşım yapılabilir.</p>
+
+  <h2>5. Saklama süreleri</h2>
+  <ul>
+    <li>Hesap ve frekans verileri: hesabınız var olduğu sürece.</li>
+    <li>Sesli gönderiler: 7 gün (havuz gönderileri 48 saat).</li>
+    <li>Geçici (Keşfet/eşleşme) frekansları: süresi dolunca otomatik silinir.</li>
+    <li>Kullanım sayaçları: 90 gün.</li>
+    <li>Şikâyet kayıtları: kötüye kullanımı önlemek için daha uzun süre saklanabilir.</li>
+  </ul>
+
+  <h2>6. Haklarınız ve hesap silme</h2>
+  <p>Hesabınızı ve verilerinizi istediğiniz an <strong>uygulama içinden</strong>
+  silebilirsiniz: <code>Ayarlar → Hesabımı sil</code>. Silme işlemi geri alınamaz ve
+  anında uygulanır. Ayrıntı ve alternatif yol için:
+  <a href="./hesap-silme.html">Hesap silme sayfası</a>.</p>
+
+  <h2>7. Çocuklar</h2>
+  <p>Bokk 13 yaşın altındaki kullanıcılara yönelik değildir. 13 yaşın altında bir
+  kullanıcıya ait veri topladığımızı fark edersek kaydı sileriz.</p>
+
+  <h2>8. Güvenlik</h2>
+  <p>Bağlantılar şifreli taşınır, sesli gönderilerin adresleri tahmin edilemeyen rastgele
+  kimlikler içerir ve sunucu erişimi kısıtlıdır. Hiçbir sistem %100 güvenli olmasa da
+  verileri en az düzeyde toplamayı ilke ediniyoruz.</p>
+
+  <h2>9. İletişim</h2>
+  <p>Sorularınız için: <a href="mailto:cengiz7karaaslan@gmail.com">cengiz7karaaslan@gmail.com</a></p>
+
+  <footer>Bokk · Gizlilik Politikası · <a href="./privacy.html">English version</a> · <a href="./cocuk-guvenligi.html">Çocuk Güvenliği (CSAE)</a></footer>
+</div>
+</body>
+</html>
